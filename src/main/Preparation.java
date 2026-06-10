@@ -10,8 +10,6 @@ import java.util.List;
 public class Preparation {
 
     public static List<Hero> setFormation(List<Hero> heroes) {
-        // TODO
-        //sort asc
         for (int i = 1; i < heroes.size() - 1; i++) {
             for (int j = 0; j < heroes.size() - i; j++) {
                 if (heroes.get(j).getHealth() > heroes.get(j + 1).getHealth()) {
