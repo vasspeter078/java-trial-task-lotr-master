@@ -29,19 +29,19 @@ public class Preparation {
         List<Hero> secondArray = new ArrayList<>();
         Hero lastElement = null;
 
-        //lastElement
+        //Last element
         if (!heroes.isEmpty()) {
             lastElement = heroes.getLast();
             heroes.removeLast();
         }
 
-        //firstElement
+        //First element
         if (!heroes.isEmpty()) {
             firstElement = heroes.getLast();
             heroes.removeLast();
         }
 
-        //middleElement
+        //Middle element
         if (!heroes.isEmpty()) {
             if (size % 2 != 0) {
                 middleElement = heroes.getFirst();
@@ -59,7 +59,7 @@ public class Preparation {
             }
         }
 
-        //resultList
+        //Result list
         List<Hero> resultList = new ArrayList<>();
 
         //Adding the first element
