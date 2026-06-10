@@ -1,5 +1,7 @@
 # Megoldás
 
+A feladat során az értelmezés, ötletelés, implementálás, hibajavítás és összefoglalás összesen kb. 3 órát vett igénybe. 
+
 
 ## Probléma összefoglalása
 
